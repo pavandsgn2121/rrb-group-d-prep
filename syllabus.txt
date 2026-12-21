@@ -1,0 +1,45 @@
+Mathematics
+Simplification|BODMAS,Approximate value,Square root,Percentage,Fractions,Reciprocals,Decimals,Surds and indices
+Data Interpretation|Tabular graph,Pie chart,Line graph,Bar graph
+Algebra|Identities,Linear equations (1 & 2 variables),Quadratic equation,Polynomials,Unit digit,Linear inequalities,Functions
+Percentages|Basic percentage calculations
+Number System|LCM & HCF,Divisibility & remainder,Integers,Rational & irrational numbers
+Averages|Average of weight / height / age / marks,Average expenditure,Average temperature
+Ratio and Proportion|Simple & compound ratios,Direct & indirect proportion,Component & dividend,Fourth & third proportional,Age problems,Mean proportional
+Mixture Problems|A mixture of two or more quantities
+Mensuration|Square,Rectangle,Circle,Triangle,Rhombus,Trapezium,Parallelogram,Cone,Cylinder,Cube,Cuboid,Sphere,Prism,Pyramid,Tetrahedron
+Time and Work|Work efficiency,Work & wages,Pipes & cistern
+Speed, Time and Distance|Relative speed,Average speed,Boats & streams,Trains
+Interest|Simple interest,Compound interest,Combined SI & CI
+Profit and Loss|Discount,Marked price,Partnership,Successive selling,Dishonest dealings,Mixture problems
+Number Series|Missing term,Wrong term,Series completion
+Geometry|Triangles,Congruence & similarity,Quadrilaterals,Tangents,Chords,Coordinate geometry
+Trigonometry|Identities,Functions,Heights & distances,Maximum & minimum value,Circular measure
+Probability|Basic probability problems
+
+General Intelligence & Reasoning
+Analogy|Letter-based,Number-based,Meaning-based,GK-based,Image-based
+Series|Alphabet series,Number series,Mixed series,GK series
+Coding-Decoding|Letter shifting,Coding by analogy,Fictitious language,Position-based coding
+Puzzles|Logical puzzles,Equation-based,Inequality,Seating arrangement (linear / circular),Scheduling,Double line-up,Clock & calendar
+Direction and Distance|Route-based and network problems
+Blood Relation|Family tree,Coded relations,General blood relation problems
+Alphabet & Word Test|Dictionary order,Reverse order,Prefix / suffix,Jumbled words,Matrix,Word formation
+Venn Diagram & Syllogism|Logical Venn diagrams,Syllogism problems
+Missing Number|Matrix and diagram-based missing number problems
+Non-Verbal Reasoning|Mirror image,Hidden image,Pattern completion,Cubes & dice,Paper folding & cutting,Figure counting
+Classification|Letter,Number,Meaning,GK,Image-based classification
+Verbal Reasoning|Statements & conclusions,Assumptions,Arguments,Inferences,Assertion & reason,Course of action
+
+Current Affairs & General Awareness
+Current Affairs|National & international news,Government schemes,Awards & honors,Sports,Defense,Books & authors,Important days,Appointments & resignations,Railway updates
+Geography|Indian geography,National parks,Wildlife sanctuaries,Physical features
+History|Ancient history,Medieval history,Modern history,Indian freedom struggle,Post-independence India
+Polity|Constitution of India,Fundamental rights,Government structure,Portfolios
+Economics|Indian economy,Economic reforms,Economic organizations,Banking,World economy
+Miscellaneous|Art & culture,Environment,Science & technology,Banking awareness,Cryptocurrency,Important places & events
+
+General Science
+Physics|Units and measurements,Force and laws of motion,Work, energy and power,Gravitation,Pressure,Sound and waves,Heat,Friction,Light (reflection and refraction),Current electricity,Magnetism,Magnetic effects of electric current,Sources of energy,Scientific instruments,Important inventions and discoveries related to physics
+Chemistry|Matter and its properties,Atoms and molecules,Structure of atom,Chemical reactions and equations,Periodic classification of elements,Chemical bonding,Oxidation and reduction,Combustion and flame,Acids, bases and salts,Electrolysis,Carbon and its compounds,Fuels,Metallurgy,Synthetic fibers and plastics,Metals and non-metals,Important chemical facts and discoveries
+Life Sciences (Biology)|Introduction and classification of organisms,Cell structure (cytology),Genetics,Heredity and evolution,Plant classification,Plant morphology and tissue,Photosynthesis,Plant hormones and diseases,Ecology and environment,Pollution,Animal classification,Animal tissue,Human blood and blood groups,Human organs and organ systems,Human eye,Nutrition,Human diseases,Natural resources

@@ -1,0 +1,212 @@
+Evaluate nested brackets from the inside out. A fraction bar groups its entire numerator and denominator. In 8 ÷ 2 × 4, division comes first because it is farther left.
+Estimate the order of magnitude before rounding. In a quotient, increasing the numerator pushes the estimate up while increasing the denominator pulls it down. Retain another digit if two options look close.
+Group decimal digits in pairs outward from the decimal point. √0.04 is 0.2 because 0.2 × 0.2 = 0.04. Squaring your answer is a quick check.
+Switch between familiar fractions and rates. 12.5% is one eighth, 25% is one quarter and 37.5% is three eighths. To find 37.5% of 80 divide by 8 before multiplying by 3.
+Cancel common factors across a product, never across an addition. In (2+3)/3, cancelling the two 3s would change 5/3 into 2.
+Only the divisor is inverted in a division of fractions. The reciprocal of a negative number stays negative. Multiplying the original by the proposed reciprocal should give positive one.
+Count the total decimal places of the two factors when multiplying. For division by a number between zero and one, the magnitude of a nonzero result should increase.
+A negative exponent means reciprocal. Keep the base fixed when adding exponents. In √50 + √8, simplify each radical to get 5√2 + 2√2 before combining.
+Label each cell by both row and column. If grand totals are printed, adding them to the individual rows counts the same observations twice.
+Find the missing sector by subtracting known angles from 360°. For comparisons within one pie the ratio of angles equals the ratio of amounts. Across two pies the totals may differ.
+A falling line can still represent positive values. Look at the vertical axis before interpreting it. The steepest segment shows the greatest rate of change only when the scales stay fixed.
+Check whether the vertical scale starts at zero. If a bar runs from a displayed baseline of 80 to 100, the endpoint is 100 even though its visible length spans just 20 units.
+Expanding a square produces a middle term. (a−b)² has −2ab, while (a+b)(a−b) has no middle term. Substituting small numbers exposes a wrong sign.
+Make coefficients equal before subtracting two equations. If both variables cancel and a false statement remains, there is no common solution. An identity indicates dependent equations.
+For roots p and q check p+q = −b/a and pq = c/a. A negative discriminant gives no real roots. A zero discriminant gives one distinct real root.
+Combine like terms before reading the degree. When dividing by x+3, substitute −3. A zero remainder tells you the divisor is a factor.
+Only the final digit of the base matters for a positive integer power. Digits 0, 1, 5 and 6 repeat unchanged. The cycles for 4 and 9 have length two.
+Put a hollow point on a number line for a strict inequality and a filled point for an inclusive one. Check a value on the chosen side in the original expression.
+Replace every occurrence of x by the complete input in brackets. Composition order matters. If f doubles and g adds 3, f(g(1)) gives 8 while g(f(1)) gives 5.
+A drop of 20% needs a 25% increase to recover. A value of 100 falls to 80 and the required gain of 20 is now measured against 80.
+For two positive integers, HCF × LCM equals their product. Use this to recover a missing value. This simple product check does not extend to three arbitrary numbers.
+For divisibility by 3 or 9 use digit sums. For 8 inspect the last three digits. For 11 subtract alternating digit sums and test whether the difference is a multiple of 11.
+A product has negative sign when it contains an odd number of negative factors and no zero. For addition, compare magnitudes instead of applying the product sign rule.
+A rational fraction in lowest terms terminates in decimal form exactly when its denominator contains only factors 2 and 5. For example 3/40 terminates while 1/6 repeats.
+A replacement leaves the count unchanged. A new entrant increases it. For an entrant with a score above the current mean, the new mean moves up but remains below that score.
+Multiply the daily or monthly rate by the number of periods it applies to. Include a zero-spending day when calculating the mean over every calendar day in a range.
+Keep negative readings signed. A mean of daily maximum temperatures answers a different question from the average of all hourly observations.
+Ratios preserve relative size. Multiplying both quantities by 3 leaves the ratio unchanged. Adding 3 to each generally changes it.
+Ask what remains constant. At a fixed unit price, cost per item stays fixed. For a fixed job, worker-days stay fixed if all workers have equal productivity.
+Write a = kx and b = ky. In (a+b)/(a−b), k cancels. When a equals b the denominator is zero and this form cannot be used.
+Order matters. For the fourth proportional use first × fourth = second × third. For the third proportional the middle entry appears twice, giving a square.
+Add the same number of years to both ages before calculating their future ratio. If the present ages are 10 and 20, after five years the ratio is 15:25, or 3:5.
+The positive mean proportional lies between its inputs. For 9 and 16 the geometric mean is 12, while the arithmetic mean is 12.5.
+When part of a well-mixed solution is removed, both liquid and solute leave in the same proportion. Replacing it with water restores volume but reduces concentration.
+If only the diagonal d is known, area is d²/2. The diagonal is the hypotenuse of a right triangle whose two legs are the sides of the square.
+If perimeter P and length l are known, width is P/2 − l. The diagonal is √(l²+w²), which must be longer than either side.
+For a semicircular boundary include both the arc πr and straight diameter 2r. A semicircle’s area is half the disk area. Keep π symbolic until the last step.
+An obtuse triangle may have its altitude outside the base segment. Extend the base to draw the perpendicular. With three sides known use Heron’s formula √[s(s−a)(s−b)(s−c)] for semiperimeter s.
+A diagonal is not normally the altitude. When both diagonals are known, their halves form the legs of a right triangle whose hypotenuse is a side.
+Identify the parallel pair before averaging. If the height is missing, multiply the area by two and divide by the sum of those parallel sides.
+Dropping a perpendicular and moving the triangular end to the opposite side forms a rectangle of the same area. This explains why the oblique side is excluded.
+The total surface area of a closed cone is πr(l+r). Include the disk once. For a paper cone without a base, only the lateral sector contributes.
+Unroll the curved side to obtain a rectangle of width 2πr and height h. An open bucket adds one base to this area, while a closed cylinder adds two.
+A cube has twelve edges, six faces and eight vertices. The face diagonal is a√2 and the corner-to-opposite-corner diagonal through the solid is a√3.
+An open rectangular box excludes the top face. Subtract one length × width from the total area. For capacity remember 1000 cm³ equals one litre.
+For a hemisphere the curved area is 2πr². Add the flat disk for a total of 3πr². Volume is half that of the complete sphere.
+Identify the repeated end face. In a triangular prism, first find the triangle’s area, then multiply by the length between triangles. Keep the triangle altitude separate from prism length.
+Distinguish the height to the base plane from the slope along a triangular face. For a regular square pyramid, slant height squared equals vertical height squared plus half the base edge squared.
+Any of the four triangular faces can be chosen as the base if the matching perpendicular height is used. For a regular tetrahedron of edge a the volume simplifies to a³/(6√2).
+If one worker joins late, calculate work completed in the first interval before adding rates. Check that combined completion time is shorter than either individual time when both contribute throughout.
+Split payment using individual contributions. A worker operating at double the rate for half as long contributes exactly the same amount of work.
+For alternating pipes, calculate net progress over a complete cycle. Check whether the tank fills during the last inlet interval before subtracting a later drain interval.
+In an overtaking problem identify the faster object and subtract speeds. Two vehicles moving together at equal speeds keep their separation unchanged.
+For unequal legs record time as distance divided by speed for each leg. Do not include an unmentioned stop, but include any stated rest if total journey time is requested.
+The still-water speed must exceed the stream speed for upstream progress. If the speeds are equal, the boat remains stationary relative to the bank while pointing upstream.
+Draw the front of the train at the moment it reaches a pole and again when the rear clears it. For a tunnel, extend the distance by the tunnel length.
+If interest and final amount are given, subtract interest to get principal. For a time in months divide by 12 before applying an annual rate.
+For half-yearly compounding at a nominal annual rate, halve the rate and double the number of yearly periods. A two-year term therefore has four compounding steps.
+The two-year difference shortcut assumes annual compounding and a constant rate. For three years expand (1+r)³ and subtract 1+3r, with r expressed as a decimal.
+Two reductions of 10% leave 0.9 × 0.9 = 0.81 of the marked price. The combined discount is 19% because the second reduction applies to a smaller amount.
+Apply the intended profit to cost first. Then divide the target selling price by the fraction left after discount. Check by applying the discount forwards.
+When a partner invests more capital midway, treat the original and additional contributions separately. Multiply each amount only by the months it remained in the business.
+Write each successive seller’s purchase cost on the next line. Gains compound because one person’s selling price becomes the next person’s cost.
+Write both the quantity claimed and the quantity delivered in grams. Divide extra receipts by the cost of the quantity actually delivered to calculate the gain rate.
+For a target blend between two prices, quantities of cheaper and dearer goods are in the ratio of the opposite price gaps. The closer price should receive the greater weight.
+Use the terms to the right of the gap to verify the missing value. For an alternating rule, separate odd and even positions before calculating differences.
+An incorrect term in an arithmetic sequence changes one difference upward and the next downward by equal amounts. Average its two neighbours to reconstruct it.
+Check whether each term comes from one predecessor or two. For 2, 3, 5, 8, 13 the sum of the two preceding numbers fits every available step.
+An exterior angle equals the sum of the two remote interior angles. Before computing area, confirm that the two shorter side lengths together exceed the longest side.
+Write matching vertices in order before comparing ratios. If two sides and their included angle match, SAS establishes congruence. Matching three angles establishes similarity only.
+For a cyclic quadrilateral, opposite angles add to 180°. For a parallelogram, opposite angles are equal. A rectangle satisfies both conditions.
+Draw the line from the circle centre to the external point. It is the hypotenuse, so tangent length is √(distance²−radius²), not the difference of the two lengths.
+Among chords of a fixed circle, the one nearer the centre is longer. At distance zero the chord becomes a diameter. Use this to check your formula.
+A horizontal segment has no change in y. A vertical segment has no change in x. Retain coordinate signs until the subtraction is complete, then square the differences.
+Divide the basic sine-cosine identity by sin²θ to get 1+cot²θ=cosec²θ. This step requires nonzero sine. Cancel factors only on their valid domain.
+Memorise sin 0°, 30°, 45°, 60°, 90° as √0/2 through √4/2. Reverse the list for cosine. Tangent is undefined when cosine vanishes.
+The angle of depression from a tower equals the corresponding angle of elevation from level ground because the horizontal reference lines are parallel.
+For a negative coefficient the largest expression may occur at the smallest sine value. For 4−3 sin θ the maximum is 7, attained at sin θ = −1.
+A sector with angle θ in radians has area r²θ/2. For θ = π, this becomes half the area of a circle, a useful check on the conversion.
+For independent events multiply probabilities to obtain the chance that both occur. For overlapping alternatives subtract the intersection once. A probability must lie between 0 and 1.
+Test letter positions independently. AZ to BY changes the first position by +1 and the second by −1. An identical shift for both letters would fail the model.
+A single example may allow several rules. Seek the simplest operation that also fits the other supplied pairs. For 4 → 17 and 5 → 26, squaring and adding one fits both.
+Decide whether the pair describes a user and tool, object and use, part and whole, or category and example. Reverse the sentence to detect options that swap the two roles.
+Check the category of both terms. If the first is a capital and the second a country, keep capital first in the answer. A major commercial city may be a distractor.
+Use a clock face for arrow turns. Up to right is a clockwise quarter-turn. Under a mirror, however, up remains up. Identify rotation separately from reflection.
+After Z restart with A. A forward jump of three from Y ends at B because the steps are Z, A, B. Count moves rather than including the starting letter.
+For squares the first differences are consecutive odd numbers. If these differences themselves increase by a constant, extend that second-level pattern first.
+Write letters and digits on separate lines. Combine the next predicted values only after solving both sequences. A choice satisfying one line alone is insufficient.
+For a repeating calendar sequence identify the step between consecutive months. Moving two months from December gives February of the next year.
+Decode by undoing each shift. If encoding adds four, subtract four when reading a code. A full cycle of 26 leaves the letter unchanged.
+Assign position numbers to the model. If ABCD becomes BADC, record 2–1–4–3. Apply those indices to the target without changing letter identity.
+Two shared words can leave two unknown codes interchangeable. Look for a third sentence containing only one of them. If neither is distinguished, the answer may be indeterminate.
+A letter’s forward and reverse ranks sum to 27. For example, H is eighth from the front and nineteenth from the back. Distinguish sums of ranks from joined digits.
+A clue saying A comes before B does not force them to be neighbours. Only “immediately before” requires consecutive positions. Check each remaining arrangement against every clue.
+After finding the value of a shape, check whether the final line uses one or two copies of it. Multiplication still precedes addition when pictures stand for numbers.
+A chain of weak inequalities can allow equality. If A ≥ B ≥ C, then A ≥ C follows but A > C may fail. A strict step anywhere in that directed chain removes equality.
+For people facing the centre, their left follows clockwise order and their right follows anticlockwise order. Reverse those rules for outward-facing people.
+Count possible starting slots for a block. A three-day task in a five-day week can begin only on the first three days if it must finish by Friday.
+Write both rows from geographic west to east on the same diagram. Right means east for someone facing north and west for someone facing south.
+For a clock at h hours and m minutes, compare 30h + 0.5m with 6m. Take the absolute difference and, if it exceeds 180°, subtract it from 360°.
+For network questions add only the lengths on permitted links. A straight-line shortcut may be geometrically shorter but unavailable on the stated road system.
+For two people with common grandparents, first identify whether their parents are siblings. First cousins occupy the same generation. A parent’s sibling is one generation above.
+Insert the operator definition in words without reversing its operands. If X+Y means X is Y’s mother, then Y is the child and X occupies the older generation.
+An only son can have sisters. An only child cannot have siblings. This distinction determines whether a family description fixes one person uniquely.
+Stop at the first unequal letter. A word that ends while the other continues from the same prefix sorts first. For example, train precedes trainer.
+The sum of opposite ranks counts one person twice. Subtract one from the rank sum to recover the total number in the row.
+Remove the proposed affix and test the remaining root and meaning. In “unhelpful”, un- changes polarity and -ful forms an adjective from help.
+Use letter frequencies to eliminate impossible anagrams before considering clues. An anagram of ENGINE requires two Es and two Ns, even when the letter order changes.
+Verify one known cell in the grid first. In a row-first key, increasing only the second coordinate moves horizontally. Repeated coordinates must decode to repeated letters.
+Cross off a letter every time you use it. An option may use fewer letters than the source, but cannot require an extra copy of a letter.
+For two sets with counts a and b and intersection c, the count in exactly one set is a+b−2c. For neither, subtract the union from the population.
+“All A are B” places A inside B. It does not guarantee that A has any members in formal logic. A separate “some” statement supplies an actual member.
+A valid row rule must preserve the role of each column. Switching the operation midway simply to fit the blank weakens the inference.
+For a right-hand mirror reverse the order first, then reflect each arrow. A downward arrow still points down. An up-right arrow becomes up-left.
+Choose a distinctive starting point such as a corner with three lines. Follow each required edge without skipping a segment. A crossing may add lines without obscuring the target.
+For a repeated block of length k, divide the requested position by k. A zero remainder means the final symbol of the block.
+For a painted cube divided n ways per edge, eight corner pieces have three painted faces when n ≥ 2. Interior pieces with no paint number (n−2)³.
+Sketch the last crease first and reflect each punch at the same perpendicular distance on the opposite side. A cut touching the fold can open into one connected shape.
+A square n by n grid contains 1²+2²+…+n² squares. A 3 by 3 grid has 9 small, 4 medium and 1 large square, for a total of 14.
+Alphabet distance is the difference in ranks. The count of letters strictly between two positions is one less than that distance. A to D has gap 3 with two letters between.
+Check whether the question asks for prime, composite, square or divisible numbers. One is neither prime nor composite. Two is the only even prime.
+Ask whether the terms belong to a common category at the same level. An animal name and the name of its habitat may be closely related without belonging to the same class.
+Choose a stable property such as country, region or scientific category. Verify the less familiar choices before deciding that a familiar word is the outsider.
+Choose a visual feature such as fill, edge count or orientation and apply it uniformly. Rotating a shape preserves the number of edges, while changing its fill does not change its outline.
+A necessary conclusion survives every case satisfying the premises. Check the most extreme permitted case, especially when the proposed conclusion uses “all”, “never” or “only”.
+Negate one proposed assumption at a time. If nobody could see a notice, a plan relying entirely on that notice would fail. An incidental benefit is rarely a necessary premise.
+Evaluate whether the reason directly supports the decision. A library’s opening hours affect access for workers. The colour of its walls rarely establishes a need for longer hours.
+Keep the same population and time period as the observations. Higher sales after a campaign establish a sequence of events, but other causes may explain the rise.
+When both statements are true, insert “because” between them. The reason must explain the mechanism or definition behind the assertion. A second true fact about the same object may be unrelated.
+Choose a response that is proportionate, addresses the cause and can be implemented by the stated authority. Where facts conflict, verification often comes before a permanent change.
+Track the summit series separately. COP numbers count climate conferences, while G20 identifies a different forum. Brazil hosted a G20 summit in Rio in 2024 and COP30 in Belém in 2025.
+For each welfare programme identify who qualifies, what support is offered and which public service it concerns. A housing scheme and a rooftop energy scheme can serve the same household for different purposes.
+Rank the three Padma honours in descending order as Vibhushan, Bhushan and Shri. The Bharat Ratna sits above these. Keep individual recipients separate from the count of awards when a duo shares one.
+Distinguish an event’s branded year from the calendar year it was held. Tokyo 2020 took place in 2021 and the Hangzhou 2022 Asian Games took place in 2023.
+Build a grid with partner countries in rows and army, navy and air force in columns. France appears in all three columns under different exercise names. Tri-service exercises cover all three together.
+For a translated collection, note the original title or language, the author and translator separately. The International Booker recognises both the writer and the translator of the winning English edition.
+National days can share a theme with international observances without sharing the date. India observes Teachers’ Day on 5 September. World Teachers’ Day is 5 October.
+For an appointment question note whether it asks about selection, assumption of office or departure. Use the dated predecessor-successor chain rather than assuming a historical officeholder is still in post.
+Separate infrastructure, safety systems and passenger services. A station scheme concerns facilities, a trainset concerns rolling stock and an automatic protection system concerns train operation.
+Mark drainage divides. West-flowing peninsular rivers such as the Narmada often reach the sea through estuaries. Major east-flowing rivers such as the Godavari deposit sediment in large deltas.
+Use habitat clues to narrow the location. Mangroves suggest a tidal coast, alpine habitat suggests high elevations and floodplain grasslands point towards major river valleys.
+Some names refer to a sanctuary and a larger landscape or another protected area nearby. Learn the exact designation in the question and associate it with a state and a characteristic habitat.
+A stream can disappear into the coarse porous Bhabar and reappear farther south in the wet Terai. The contrast follows the change in sediment size and drainage.
+Separate archaeological evidence, inscriptions and literary evidence. A bath or drainage system is a physical remains clue. An edict is an inscription, and a traveller’s account is a written source.
+Start by identifying the dynasty. The Khaljis and Tughlaqs were part of the Delhi Sultanate. Babur’s victory over Ibrahim Lodi marks the transition to Mughal rule in 1526.
+The Diwani grant gave the Company revenue-collection rights. It is different from military victory. Trace the sequence from control of revenue to administrative reform and finally Crown rule.
+Tie each movement to a method. Boycotting institutions was central to Non-Cooperation, deliberate violation of the salt laws to Civil Disobedience, and immediate British withdrawal to Quit India.
+Keep three milestones separate: political independence in 1947, constitutional adoption in 1949 and the republic in 1950. Later reorganisation changed internal boundaries within the Union.
+A Part groups provisions by subject. An Article supplies a numbered rule. A Schedule gives supporting details. For example, the Eighth Schedule lists languages, while Part III groups rights.
+Use the wording to distinguish equality in general from equality in public employment. For a court-remedy question identify the court named in the prompt before selecting an article.
+A ceremonial or constitutional head and a head of government are different roles. Link President with Prime Minister at Union level and Governor with Chief Minister at state level.
+An individual minister can hold several portfolios. When a question asks which department deals with an issue, classify the function first. When it asks who held office, check the year.
+Avoid counting intermediate goods twice. If wheat worth ₹50 becomes bread sold for ₹80, the total value added along that simplified chain is ₹80, counting ₹50 and the additional ₹30.
+Selling a small public shareholding can be disinvestment without transferring control. Privatisation involves moving ownership or control to private participants. Delicensing instead concerns permission to operate.
+Look at geographical reach and function. A national regulator supervises a defined domestic market. An international lender can finance member countries, while a trade organisation administers trading rules.
+Look for the location of the reserve. CRR involves cash balances with RBI, while SLR involves specified liquid assets maintained by banks. The two ratios serve different regulatory functions.
+If the quotation changes from ₹80 to ₹85 per dollar, a dollar costs more rupees. The rupee has weakened against the dollar. Always identify which currency is priced in the other.
+Dance traditions from the same state require another clue. In Kerala, dramatic makeup and narrative theatre suggest Kathakali, whereas a flowing solo style suggests Mohiniyattam.
+An organism can be endemic without being endangered. Endemism describes geographic restriction. Threat status concerns the risk of extinction.
+A mission can include a launcher, spacecraft, lander and rover. Chandrayaan-3 names the mission, Vikram the landing component and Pragyan the vehicle that moved across the surface.
+Read abbreviations by their last word. A code identifies something, a system processes a transaction, a corporation operates infrastructure and a classification describes an asset.
+Distinguish the unit being transferred from the system recording it. An asset may change market value even when the quantity held is unchanged. A design target for a stable value is not a guarantee.
+A single movement can involve multiple places. The Salt March began at Sabarmati Ashram and reached Dandi. Identify whether the question asks for the starting point, destination or site of an incident.
+Convert prefixes before combining measurements. A millimetre is 10⁻³ m, a square millimetre is 10⁻⁶ m² and a cubic millimetre is 10⁻⁹ m³. The exponent applies to the conversion factor too.
+Draw a separate force diagram for each body. Action and reaction do not cancel on one object because they act on different objects. A zero net force permits steady nonzero velocity.
+Only the component along the displacement does work. Carrying a bag horizontally at constant height involves zero mechanical work by a purely vertical support force on the bag.
+Gravitational force depends on both masses. Doubling both masses multiplies the force by four. Doubling their separation at the same time divides it by four, leaving the original force.
+At the same depth in the same stationary fluid, pressure is equal regardless of vessel shape. Gauge pressure omits atmospheric pressure. Absolute pressure includes it.
+In an echo problem the sound travels out and back. If an echo returns after 2 seconds at 340 m/s, the wall is 340 m away because the round trip covers 680 m.
+A temperature change of 1°C has the same size as 1 K. During a phase change at constant pressure, added heat can change the state without raising the temperature.
+Static friction adjusts to oppose impending slip up to a limiting value. A small applied push need not produce the maximum frictional force. The direction depends on relative slip at the contact.
+A ray 20° to the surface is 70° to the normal. At normal incidence light can change speed and wavelength without bending. Its frequency remains fixed across the boundary.
+Parallel resistors offer additional paths. The equivalent resistance of two positive resistors in parallel is less than either resistance. Two identical 6 Ω resistors give 3 Ω in parallel or 12 Ω in series.
+Breaking a bar magnet gives smaller magnets with both poles. A compass needle aligns with the local field, so plotting its direction at several locations traces the field pattern.
+Increasing current or the number of turns per unit length strengthens an ideal solenoid’s field. In a motor, reversing either the current or field reverses force. Reversing both preserves it.
+Follow energy transformations. In hydroelectric generation water loses gravitational potential energy, gains motion, turns a turbine and drives a generator. Losses appear mainly as heat and sound.
+A meter in series must have low resistance to avoid disturbing current. A meter connected across two points needs high resistance to draw little current. These design choices explain ammeter and voltmeter connections.
+Distinguish the phenomenon from a device using it. Oersted connected steady current with magnetic effects. Faraday showed that changing magnetic flux can produce an electrical response.
+A change of state preserves chemical identity. Melting ice still gives H₂O. Decomposing water into hydrogen and oxygen changes composition and is a chemical change.
+A coefficient multiplies every atom in the following formula. In 3Ca(OH)₂ there are 3 calcium, 6 oxygen and 6 hydrogen atoms because the group multiplier applies to both O and H.
+For a 2+ ion subtract two electrons from the neutral count. For a 1− ion add one. Forming an ordinary ion changes electrons without altering the atomic number.
+Balance elements that occur in few compounds first. In 4Fe + 3O₂ → 2Fe₂O₃ the left and right each contain four iron atoms and six oxygen atoms. Use smallest whole-number coefficients.
+Across a period the main electron shell stays the same while nuclear charge rises. Down a group additional shells usually increase radius despite the increasing number of protons.
+Solid sodium chloride contains ions but they are locked in place. In a melt these ions can move and carry current. The presence of charge alone is insufficient for conduction.
+Follow both partners. In Zn + Cu²⁺ → Zn²⁺ + Cu, zinc loses two electrons and copper ions gain them. The substance causing reduction is itself oxidised.
+A candle wick draws liquid wax upwards. Wax vapour burns above the wick. The bright yellow region contains hot soot, while the better oxygenated outer region burns more completely.
+The pH scale is logarithmic. At the same temperature, a solution at pH 3 has ten times the hydrogen ion activity of one at pH 4. Do not treat the difference as one percent.
+Use the reaction to remember electrode names. Oxidation takes place at the anode and reduction at the cathode. In an electrolytic cell the external supply makes the cathode negative.
+Successive members of a homologous series differ by CH₂, a relative mass difference of 14. Compare methane CH₄ with ethane C₂H₆ to see this step.
+Equal masses of two fuels can release different amounts of heat. Multiply the calorific value by mass in kilograms to obtain total energy in kilojoules. Usable energy also depends on efficiency.
+A mineral becomes an ore when extraction is economically feasible. First remove unwanted material, then extract the metal from its compound, and finally refine it if higher purity is required.
+Classify material by behaviour on reheating. Thermoplastic chains can slide past one another when softened. A cross-linked thermoset has a network that prevents the same reshaping.
+Learn exceptions alongside the general rule. Graphite conducts despite being a non-metal. Mercury is a liquid metal. Sodium is soft enough to cut despite being metallic.
+Match an experiment to what it established. Most alpha particles passing straight through foil supported a mostly empty atom. A few large deflections indicated a compact positive nucleus.
+Read a scientific name as a two-part label. In Homo sapiens the first word is the genus, and both words together name the species. Members of one genus may belong to different species.
+Trace a secreted protein from ribosomes on rough endoplasmic reticulum through transport vesicles to the Golgi apparatus for modification and packaging. The sequence distinguishes synthesis from distribution.
+For Tt × Tt the genotype ratio is 1 TT : 2 Tt : 1 tt. With complete dominance the first two classes look alike, producing a phenotype ratio of 3:1.
+Individuals vary and populations evolve across generations. Selection favours existing heritable differences when they influence reproductive success. A useful change acquired during life need not enter offspring DNA.
+Use three questions to identify major plant groups. Are conducting tissues present? Are there seeds? Are those seeds inside a fruit? A fern answers yes, no, and the final question does not apply.
+Meristematic tissue actively divides. Permanent tissue is differentiated for specific roles. At a root tip, division creates new cells and subsequent elongation contributes to length.
+In the simplified equation 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, the carbon atoms come from carbon dioxide. The oxygen gas released during the light reactions originates from water.
+In shoots, unequal growth can bend the tip towards light. Cells on the shaded side elongate more. This is a growth response, unlike damage caused by an infectious agent.
+Energy flows through a food chain and dissipates as heat. Nutrient atoms can cycle back through decomposers. With an assumed 10% transfer, two trophic steps leave about 1% of the starting energy.
+Separate cause, pathway and outcome. Nutrient runoff can increase algae. As dead material decomposes, microorganisms consume dissolved oxygen, leaving less oxygen for aquatic animals.
+Classify by body structure before habitat. A bat belongs with mammals despite flying. A whale belongs with mammals despite swimming. Feathers provide a distinctive clue for birds.
+Connect tissue structure to movement. A tendon transmits muscular pull to a bone. A ligament stabilises the relationship between bones at a joint. Both are connective tissues.
+Read ABO questions in terms of red-cell surface markers. The name AB indicates both markers and O indicates neither A nor B. Rh typing supplies a separate classification.
+Trace pulmonary circulation from the right ventricle through the pulmonary artery to the lungs and back through pulmonary veins to the left atrium. Arteries are named by direction away from the heart.
+For near focus, ciliary muscles contract and the eye lens becomes more curved. In myopia distant objects focus in front of the retina. In hypermetropia near objects would focus behind it.
+Separate energy sources from regulatory nutrients. Fat provides about 9 kcal per gram, while carbohydrate and protein each provide roughly 4. Vitamins assist processes without supplying calories.
+A pathogen causes an infection and a vector transmits it. Mosquitoes can carry different organisms. Anopheles is associated with malaria and Aedes with dengue. A deficiency disease has a different cause.
+Compare the rate of withdrawal with the rate of replacement. Even a renewable resource can decline if use exceeds regeneration. Paving a catchment usually increases surface runoff and reduces local infiltration.

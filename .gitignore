@@ -1,0 +1,12 @@
+/.vercel/
+/dist/
+/.env*
+node_modules/
+__pycache__/
+*.pyc
+*.log
+/*.png
+/*backup*.json
+/*railprep*.json
+Thumbs.db
+.DS_Store

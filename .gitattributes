@@ -1,0 +1,4 @@
+* text=auto eol=lf
+mock-data/** -text -diff -merge
+index.html -diff
+*.json -diff
