@@ -1,0 +1,9 @@
+dist/
+.git/
+*.png
+*.log
+.env*
+node_modules/
+__pycache__/
+*backup*.json
+*railprep*.json
