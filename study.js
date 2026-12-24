@@ -16,7 +16,7 @@ function validPlan(d){
  return validTimelines(p)&&validExams(d)&&validClock(d)&&['blocks','marked'].every(k=>d[k]===undefined||d[k]&&typeof d[k]==='object'&&!Array.isArray(d[k])&&Object.entries(d[k]).every(([key,val])=>/^\d{1,2}(-\d)?$/.test(key)&&val===true))&&(!d.focus||Number.isInteger(d.focus)&&!!all[d.focus])
 }
 function initPlan(){if(data.plan?.version!==3){data.plan={start:data.plan?.start||day(),budget:480,am:'09:00',pm:'14:45',version:3};if(!initiallyEmpty)save()}}
-let chosenDay=null,methodFilter=-1,onlySaved=false,mapTopic=0,mapFocus=0
+let chosenDay=null,methodFilter=-1,onlySaved=false,mapTopic=0,mapFocus=0,scheduleView='month'
 const todayIndex=()=>Math.round((Date.parse(day())-Date.parse(data.plan.start))/86400000)
 const clampDay=d=>Math.min(55,Math.max(0,d))
 const planDate=d=>new Date(Date.parse(data.plan.start)+86400000*d).toISOString().slice(0,10)
@@ -80,14 +80,19 @@ function timeline(d,compact=false){
 }
 function toggleBlock(id,on){data.blocks??={};if(on)data.blocks[id]=true;else delete data.blocks[id];save();let y=scrollY;render();window.scrollTo(0,y)}
 function chooseDay(d){chosenDay=clampDay(d);render()}
+function monthCalendar(d){
+ let first=new Date(planDate(d)+'T12:00');first.setDate(1);let start=(first.getDay()+6)%7,count=new Date(first.getFullYear(),first.getMonth()+1,0).getDate()
+ let cells=Array.from({length:Math.ceil((start+count)/7)*7},(_,i)=>{let date=new Date(first);date.setDate(i-start+1);let iso=date.toISOString().slice(0,10),idx=Math.round((Date.parse(iso)-Date.parse(data.plan.start))/86400000);return {date,idx,inMonth:date.getMonth()===first.getMonth()}})
+ return `<section class=monthPanel><div class=monthHead><div><div class=eyebrow>PREPARATION MONTH</div><h2>${first.toLocaleDateString('en-GB',{month:'long',year:'numeric'})}</h2><small>Every study block, rest day and weekly mock in one place</small></div><div class=monthActions><button class=outline onclick="chooseDay(Math.max(0,Math.min(55,todayIndex())))">Today</button><button class=outline onclick="editPlan()">Edit plan</button></div></div><div class=monthLegend><span><i class="dot studyDot"></i> Study day</span><span><i class="dot mockDot"></i> Mock day</span><span><i class="dot doneDot"></i> Completed</span></div><div class=monthWeekdays>${['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(x=>`<span>${x}</span>`).join('')}</div><div class=monthGrid>${cells.map(c=>{let valid=c.idx>=0&&c.idx<56,rows=valid?planRows(c.idx):[],done=valid?rows.filter((_,i)=>data.blocks?.[blockKey(c.idx,i)]).length:0,mock=valid&&c.idx%7===6;return `<button class="monthCell ${c.inMonth?'':'outside'} ${c.idx===d?'selected':''} ${mock?'isMock':''}" ${valid?`onclick="chooseDay(${c.idx})"`:''}><span class=monthNumber>${c.date.getDate()}</span>${valid?`<span class=monthType>${mock?'Mock':'Study'}</span><span class=monthProgress><b>${done}</b>/${rows.length}</span>${done===rows.length?'<span class=monthCheck>✓</span>':''}`:''}</button>`}).join('')}</div></section>`
+}
 function timetable(){
  let d=chosenDay??clampDay(todayIndex()),w=Math.floor(d/7),slots=planRows(d)
- return `<div class="row between titleRow"><h1>Timetable</h1><button class=outline onclick="editPlan()">Edit plan</button></div>
+ return `<div class=scheduleShell><div class=scheduleTop><div class=crumb>OPERATIONS <span>›</span> <b>Schedule</b></div><div class=scheduleTitle><div><h1>Study schedule</h1><p>${formatDate(planDate(0),{month:'short',day:'numeric'})} – ${formatDate(planDate(55),{month:'short',day:'numeric',year:'numeric'})} · ${data.plan.budget/60} study hours daily</p></div><div class=scheduleControls><button class=iconButton onclick="chooseDay(todayIndex())">‹</button><button class=outline onclick="chooseDay(todayIndex())">Today</button><button class=iconButton onclick="chooseDay(todayIndex())">›</button><button class=primary onclick="editPlan()">+ Edit schedule</button></div></div><div class=scheduleTabs><button class=active>Month</button><select aria-label=Week onchange="chooseDay(+this.value*7+${d%7})">${Array.from({length:8},(_,x)=>`<option value="${x}" ${w===x?'selected':''}>Week ${x+1}</option>`).join('')}</select></div></div>${monthCalendar(d)}
  <p class=muted>8 weeks · ${data.plan.budget/60} hours a day · ${formatDate(planDate(0),{month:'short',day:'numeric'})} – ${formatDate(planDate(55),{month:'short',day:'numeric',year:'numeric'})}</p>
  <div class=panel><div class="row between"><select aria-label="Week" class=compact onchange="chooseDay(+this.value*7+${d%7})">${Array.from({length:8},(_,x)=>`<option value="${x}" ${w===x?'selected':''}>Week ${x+1}</option>`).join('')}</select><button class=link onclick="chooseDay(todayIndex())">Today</button></div>
  <div class=week>${Array.from({length:7},(_,i)=>{let x=w*7+i,date=planDate(x),rows=planRows(x);return `<button class="${x===d?'selectedDay':''}" onclick="chooseDay(${x})"><small>${formatDate(date,{weekday:'short'})}</small>${+date.slice(-2)}<span>${rows.filter((_,s)=>data.blocks?.[blockKey(x,s)]).length}/${rows.length}</span></button>`}).join('')}</div>
  <div class="row between section"><h2>${formatDate(planDate(d))}</h2><small>${d%7===6?'Mock and review':'Study day'} · ${slots.length} blocks</small>${data.plan.budget===480?`<button class=outline onclick="editTimeline(${d})">Edit timeline</button>`:''}</div>${dailyStart(d)}${timeline(d)}</div>
- <p class=muted>Breaks do not count towards study time. Start runs the timer and logs studied minutes. Select a title to preview without timing.</p><button class=outline onclick="session()">+ Log a session</button>`
+ </div><p class=muted>Breaks do not count towards study time. Start runs the timer and logs studied minutes. Select a title to preview without timing.</p><button class=outline onclick="session()">+ Log a session</button>`
 }
 function editPlan(){
  if(data.timer)return modal('Timer active','<p>Stop your current block before editing the schedule.</p>')
